@@ -1,16 +1,21 @@
-# This is a sample Python script.
+from Module_C_Neural_Network.neural_network import main as neural_network_main
+def main():
+    while True:
+        print("\n================================")
+        print(" WATER POTABILITY PREDICTION")
+        print("================================")
+        print("1. Neural Network Module")
+        print("2. Exit")
+        choice = input("\nEnter your choice: ")
+        if choice == "1":
+            neural_network_main()
 
-# Press Ctrl+F5 to execute it or replace it with your code.
-# Press Double Shift to search everywhere for classes, files, tool windows, actions, and settings.
+        elif choice == "2":
+            print("Exiting Water Potability Prediction.")
+            break
 
+        else:
+            print("Invalid choice. Please try again.")
 
-def print_hi(name):
-    # Use a breakpoint in the code line below to debug your script.
-    print(f'Hi, {name}')  # Press F9 to toggle the breakpoint.
-
-
-# Press the green button in the gutter to run the script.
-if __name__ == '__main__':
-    print_hi('PyCharm')
-
-# See PyCharm help at https://www.jetbrains.com/help/pycharm/
+if __name__ == "__main__":
+    main()
